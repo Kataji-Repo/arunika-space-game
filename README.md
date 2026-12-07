@@ -1,6 +1,8 @@
 # ARUNIKA — Penjelajah Sabuk Asteroid
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/Kataji-Repo/arunika-space-game/rank.svg)
+![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/Kataji-Repo/arunika-space-game/reward.svg)
 
 An original 2D top-down space exploration game, built for the
 [make.fun "Make the best space exploration game" bounty](https://make.fun/c/best-space-exploration-game-20261204-1200).
